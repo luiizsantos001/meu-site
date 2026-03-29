@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Equipe - Restaurante Gourmet</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+
+@keyframes flameFlicker {
+  0%, 100% { transform: scale(1) translateY(0); opacity: 1; }
+  50% { transform: scale(1.1) translateY(-2px); opacity: 0.85; }
+}
+
+.fa-fire-burner {
+  animation: flameFlicker 1.5s infinite ease-in-out;
+}
+
+@keyframes smilePulse {
+  0%, 100% { color: #b30000; filter: drop-shadow(0 0 0 #b30000); }
+  50% { color: #ff4d4d; filter: drop-shadow(0 0 8px #ff4d4d); }
+}
+
+.fa-face-smile {
+  animation: smilePulse 3s infinite ease-in-out;
+}
+
+@keyframes utensilsSwing {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(10deg); }
+}
+
+.fa-utensils {
+  display: inline-block;
+  animation: utensilsSwing 3s infinite ease-in-out;
+}
+
+/* ======= Título da seção equipe ======= */
+section.equipe h2 {
+  color: #b30000;
+  font-size: 100px;
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+  font-weight: 1000;
+  letter-spacing: 0.5px;
+}
+
+
+/* === Cards com fundo suave e borda === */
+.card {
+  background-color: #fffdfa;
+  border-radius: 20px;
+  border: 1px solid #ffe6e6;
+  padding: 20px;
+  text-align: center;
+  width: 260px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Efeito de hover nos cards */
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 0, 0, 0.4);
+}
+
+/* === Fade in na rolagem (JS adiciona a classe abaixo) === */
+.card.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ======= Estilos Gerais ======= */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff6ed;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(90deg, #a83d0b, #cc0909);
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: #b30000;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin: 0 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover {
+  background-color: #ff1a1a;
+}
+
+/* ======= Seção Equipe ======= */
+section.equipe {
+  text-align: center;
+  padding: 40px 20px 80px 20px;
+  flex: 1;
+}
+
+section.equipe h2 {
+  color: #b30000;
+  font-size: 24px;
+  margin-bottom: 40px;
+}
+
+.equipe-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px; /* Aumentei o espaço entre os cards */
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 260px;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.icon {
+  color: #b30000;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #b30000;
+  margin-bottom: 10px;
+  font-size: 20px; 
+  font-weight: 600;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Efeito de hover */
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: scale(1.05); 
+  box-shadow: 0 10px 20px rgba(255, 0, 0, 0.4);
+}
+
+/* ======= Rodapé ======= */
+footer {
+  background-color: #970101;
+  color: white;
+  text-align: center;
+  padding: 5px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NOSSA EQUIPE</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="contato.html">Contato</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+    </header>
+
+    <section class="equipe">
+        <h2>Conheça quem faz o sabor acontecer 🍔</h2>
+
+        <div class="equipe-container">
+            <!-- Raissa -->
+            <div class="card">
+                <img src="rayray.jpg" alt="Raissa Silva">
+                <div class="card-content">
+                    <i class="fa-solid fa-utensils icon"></i>
+                    <h3>Raissa Silva</h3>
+                    <p>Chef principal especializada em culinária gourmet e criadora dos nossos hambúrgueres artesanais.</p>
+                </div>
+            </div>
+
+            <!-- Viviane -->
+            <div class="card">
+                <img src="vivi.jpg" alt="Viviane Martins">
+                <div class="card-content">
+                    <i class="fa-solid fa-face-smile icon"></i>
+                    <h3>Viviane Martins</h3>
+                    <p>Atendente dedicada a oferecer o melhor atendimento com rapidez, simpatia e muito carinho.</p>
+                </div>
+            </div>
+
+            <!-- Luiz Gabriel -->
+            <div class="card">
+                <img src="gabs.jpg" alt="Luiz Gabriel">
+                <div class="card-content">
+                    <i class="fa-solid fa-fire-burner icon"></i>
+                    <h3>Luiz Gabriel</h3>
+                    <p>Especialista em operações e qualidade. Garante que cada hambúrguer seja servido com perfeição.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy;2025</footer>
+
+</body>
+
+<script>
+    // Fade-in dos cards ao carregar a página
+    document.addEventListener("DOMContentLoaded", function () {
+        const cards = document.querySelectorAll(".card");
+        cards.forEach((card, index) => {
+            setTimeout(() => {
+                card.classList.add("fade-in");
+            }, index * 200);
+        });
+    });
+</script>
+
+</html>

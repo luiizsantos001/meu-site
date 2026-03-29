@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Página Inicial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Bem-vindo ao CruzBurguers</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="serviços.html">Serviços</a>
+      <a href="contato.html">Contato</a>
+      <a href="equipe.html">Equipe</a>
+    </nav>
+  </header>
+  <main>
+  <h2>Aqui tem os melhores sabores!</h2>
+  <p>Sabores incriveis e atendimento especial. Veja abaixo nosso cardápio online:</p>
+  <a href="http://127.0.0.1:5500/meusite/servi%C3%A7os.html" class="botao-pedir">Peça Agora</a>
+  <section class="comida">
+    <h3>Cardápio</h3>    
+    <div class="itens-comida">
+      <div class="item">
+      <img src="pizza.jpg" width="270" height="200">
+        <h4>Pizza Margherita</h4>
+        <p>Molho de tomate, mussarela, manjericão</p>
+        <span>R$ 35,00</span>
+      </div>
+      <div class="item">
+      <img src="nhamburguer-caseiro-artesanal.jpg" width="270" height="200">
+        <h4>Hambúrguer Artesanal</h4>
+        <p>Pão brioche, carne 150g, queijo, alface, tomate</p>
+        <span>R$ 28,00</span>
+      </div>
+      <div class="item">
+        <img src="salada-caesar-canvapro.jpg" width="270" height="200">
+        <h4>Salada Caesar</h4>
+        <p>Alface americana, frango grelhado, parmesão, croutons</p>
+        <span>R$ 22,00</span>
+      </div>
+      <div class="item">
+      <img src="receitas-de-sucos-naturais-1140x713.jpg" width="270" height="200">
+        <h4>Suco Natural</h4>
+        <p>Laranja, morango, limão, abacaxi</p>
+        <span>R$ 8,00</span>
+      </div>     
+    </div>
+  </section>  
+</main>  
+  <footer>&copy;2025</footer>
+  <script src="script.js"></script>
+
+
+
+
+
+
+
+<!--INICIO CHATBOT-->
+
+
+<!-- BOTÃO -->
+<div id="chat-btn">💬</div>
+
+<!-- CHAT -->
+<div id="chat-box">
+  <div id="chat-header">
+    <span>Atendente 🍔</span>
+    <div>
+      <span id="min-chat">➖</span>
+      <span id="clear-chat">🧹</span>
+    </div>
+  </div>
+
+  <div id="chat-messages"></div>
+
+  <div id="chat-options"></div>
+
+  <div id="chat-input-area">
+    <input type="text" id="chat-input" placeholder="Digite sua mensagem..." />
+    <button id="send-btn">➤</button>
+  </div>
+</div>
+
+<script src="chat.js"></script>
+</body>
+</html>
